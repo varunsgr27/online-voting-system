@@ -1,0 +1,4 @@
+body { background: #f4f6f9; }
+body.dark { background: #121212; color: white; }
+body.dark .card { background: #1f1f1f; color: white; }
+body.dark .form-control { background: #2c2c2c; color: white; border-color: #555; }
